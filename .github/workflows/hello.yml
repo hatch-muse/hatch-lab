@@ -1,0 +1,14 @@
+name: Hello
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: System info
+        run: |
+          uname -a
+          nproc
+          free -h
